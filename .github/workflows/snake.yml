@@ -18,9 +18,9 @@ jobs:
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/github-contribution-grid-snake.svg?margin=0&hide_progress=true&color_snake=EF4444
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&margin=0&hide_progress=true&color_snake=EF4444
+         outputs: |
+            dist/github-contribution-grid-snake.svg?margin=0&hide_progress=true&color_snake=B91C1C
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&margin=0&hide_progress=true&color_snake=B91C1C
 
       - name: Push github-contribution-grid-snake.svg to the output branch
         uses: crazy-max/ghaction-github-pages@v4
