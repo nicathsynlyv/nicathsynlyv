@@ -26,11 +26,11 @@
 ---
 
 ### 🧠 What I Build & Engineering Focus
-- **Backend & SaaS Systems:** Multi-tenant architectures, real-time order & tracking workflows, and CRM/automation APIs built with **Java 21 & Spring Boot**
+- **Backend & SaaS Systems:** Multi-tenant architectures, real-time order workflows, and CRM/automation APIs built with **Java 21 & Spring Boot**
 - **Clean Architecture:** Layered design (`Controller → Service → Repository → Entity`) with strict DTO mapping and constructor injection
 - **Security & Auth:** Stateless JWT authentication, HTTP-only refresh cookie rotation, OAuth2 social login, and IP-based rate limiting
 - **Testing & Quality:** Automated integration testing with **Testcontainers**, **MockMvc**, **JUnit 5**, and **AssertJ**
-- **Deployment & DevOps:** Containerized multi-service applications with **Docker Compose**, **GitHub Actions CI/CD**, and **Linux VPS** administration
+- **Deployment & DevOps:** Containerized multi-service applications with **Docker Compose** and **GitHub Actions CI/CD**
 
 ---
 
@@ -42,7 +42,6 @@
   <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white" />
   <img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white" />
   <img src="https://img.shields.io/badge/REST_API-02569B?style=for-the-badge&logo=fastapi&logoColor=white" />
-  <img src="https://img.shields.io/badge/WebSocket-010101?style=for-the-badge&logo=socketdotio&logoColor=white" />
   <img src="https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black" />
 </p>
 
@@ -50,14 +49,12 @@
 <p>
   <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
   <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
-  <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" />
 </p>
 
 **DevOps, Testing & Tools**
 <p>
   <img src="https://img.shields.io/badge/Docker-2CA5E0?style=for-the-badge&logo=docker&logoColor=white" />
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
   <img src="https://img.shields.io/badge/JUnit5-25A162?style=for-the-badge&logo=junit5&logoColor=white" />
