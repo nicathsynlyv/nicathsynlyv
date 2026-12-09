@@ -5,8 +5,8 @@
 <p align="center">
   <a href="https://nicathsynlyv.com" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-nicathsynlyv.com-0A66C2?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio"/>
-  </a>
-  <a href="www.linkedin.com/in/nijathuseynaliyev" target="_blank">
+    
+<a href="https://www.linkedin.com/in/nijathuseynaliyev" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="mailto:huseynaliyevnijat@gmail.com">
