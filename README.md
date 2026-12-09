@@ -1,95 +1,83 @@
-<!-- Banner -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:0EA5E9,100:38BDF8&height=200&section=header&text=Nicat%20H%C3%BCseyn%C9%99liyev&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Java%20Backend%20Developer&descSize=20&descAlignY=58&animation=fadeIn" alt="Banner" />
-</p>
+<h1 align="left">Nicat Hüseynəliyev</h1>
 
-<!-- Typing animation -->
-<p align="center">
-  <a href="https://nicathsynlyv.com">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=38BDF8&center=true&vCenter=true&width=760&lines=Building+scalable+%26+secure+Spring+Boot+APIs;Multi-tenant+SaaS+%7C+Real-time+backends;Clean+architecture.+Tested.+Containerized." alt="Typing SVG" />
-  </a>
-</p>
+**Java backend engineer** building secure, scalable APIs and multi-tenant SaaS systems with Spring Boot.  
+Baku, Azerbaijan · IT graduate, 2026
 
-<!-- Links -->
-<p align="center">
-  <a href="https://nicathsynlyv.com"><img src="https://img.shields.io/badge/Portfolio-nicathsynlyv.com-0EA5E9?style=flat-square&logo=google-chrome&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/nijathuseynaliyev"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:huseynaliyevnijat@gmail.com"><img src="https://img.shields.io/badge/Email-Get%20in%20touch-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-  <img src="https://komarev.com/ghpvc/?username=nicathsynlyv&label=Profile+views&color=0e75b6&style=flat-square" alt="Profile views" />
-</p>
+[![Portfolio](https://img.shields.io/badge/Portfolio-nicathsynlyv.com-0EA5E9?style=flat-square&logo=googlechrome&logoColor=white)](https://nicathsynlyv.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-nijathuseynaliyev-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nijathuseynaliyev)
+[![Email](https://img.shields.io/badge/Email-huseynaliyevnijat@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:huseynaliyevnijat@gmail.com)
 
 ---
 
-## 👋 About me
+### What I do
 
-I'm a **Java backend developer** and **IT graduate (2026)** based in **Baku, Azerbaijan**. I design and build REST APIs, multi-tenant SaaS platforms and real-time backend systems, with a strong focus on clean code, security and reliability.
+I design the part of the product users never see but always depend on: authentication, order flows, data consistency, and the infrastructure that keeps it all running. My focus is **Java 21 + Spring Boot** on top of **PostgreSQL** and **Redis**, shipped in **Docker** with **CI/CD**.
 
-- 🔭 **Building:** multi-tenant architectures, real-time order workflows, CRM/automation APIs
-- 🌱 **Deepening:** microservices architecture, system design, high-concurrency Java
-- 💬 **Ask me about:** Java 21, Spring Boot, Spring Security (JWT / OAuth2), PostgreSQL, Redis, Docker
-- 🌐 **More of my work:** [nicathsynlyv.com](https://nicathsynlyv.com)
+### Reference architecture
 
----
-
-## 🧱 How I build
-
-```text
-Client ──► Controller ──► Service ──► Repository ──► Entity / DB
-              │              │
-              └── DTO mapping ┴── constructor injection, validation, exception handling
+```mermaid
+flowchart LR
+    C[Web / Mobile Client] -->|HTTPS + JWT| A[Spring Boot API]
+    A --> S[Service Layer]
+    S --> R[(PostgreSQL)]
+    S --> K[(Redis cache and rate limits)]
+    A -.->|OAuth2| P[Identity Providers]
+    subgraph Docker Compose
+        A
+        S
+        R
+        K
+    end
+    G[GitHub Actions] -->|build, test, push| H[Docker Hub]
 ```
 
-| Area | What I do |
+### Engineering standards
+
+| | |
 |---|---|
-| 🏛️ **Architecture** | Layered design, strict DTO mapping, constructor injection, global exception handling |
-| 🔐 **Security** | Stateless JWT auth, HTTP-only refresh-cookie rotation, OAuth2 social login, IP-based rate limiting |
-| 🧪 **Testing** | Unit + integration tests with JUnit 5, MockMvc and Testcontainers |
-| 🚢 **DevOps** | Dockerized multi-service apps, Docker Compose, Docker Hub, GitHub Actions CI/CD |
+| **Architecture** | Controller → Service → Repository → Entity, strict DTO mapping, constructor injection |
+| **Security** | Stateless JWT, HTTP-only refresh-cookie rotation, OAuth2 social login, IP-based rate limiting |
+| **Quality** | JUnit 5, MockMvc and Testcontainers: tests run against real PostgreSQL, not mocks |
+| **Delivery** | Multi-service Docker Compose setups, images on Docker Hub, GitHub Actions pipelines |
+
+### Selected work
+
+**Restaurant QR** · multi-tenant QR menu and real-time ordering platform  
+`Java 21` `Spring Boot` `PostgreSQL` `Redis` `Docker`  
+[Repository →](https://github.com/nicathsynlyv)
+
+**Excermol** · Spring Boot backend core system with automated tests and an admin dashboard  
+`Spring Boot` `Spring Security` `JUnit 5`  
+[Repository →](https://github.com/nicathsynlyv)
+
+### Stack
+
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,spring,postgres,redis,docker,githubactions,git,maven,postman,idea&theme=dark&perline=10">
+    <img alt="Tech stack" src="https://skillicons.dev/icons?i=java,spring,postgres,redis,docker,githubactions,git,maven,postman,idea&theme=light&perline=10">
+  </picture>
+</p>
+
+<sub>Also comfortable with React and TypeScript for frontend work.</sub>
+
+### Currently
+
+Deepening **microservices architecture**, **system design** and **high-concurrency Java**.
+
+### GitHub
+
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=nicathsynlyv&show_icons=true&theme=tokyonight&hide_border=true&count_private=true">
+    <img height="150" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=nicathsynlyv&show_icons=true&theme=default&hide_border=true&count_private=true">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=nicathsynlyv&layout=compact&theme=tokyonight&hide_border=true&langs_count=6">
+    <img height="150" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nicathsynlyv&layout=compact&theme=default&hide_border=true&langs_count=6">
+  </picture>
+</p>
 
 ---
 
-## 🛠️ Tech stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,postgres,redis,docker,githubactions,git,postman,idea,maven&perline=10" alt="Backend stack" />
-</p>
-
-<p align="center">
-  <sub><b>Frontend familiarity</b></sub><br/>
-  <img src="https://skillicons.dev/icons?i=react,ts,html,css&perline=4" alt="Frontend stack" />
-</p>
-
----
-
-## 🚀 Featured projects
-
-<!-- Replace the repo links below with your real repositories -->
-
-| Project | Description | Stack |
-|---|---|---|
-| **[Restaurant QR](https://github.com/nicathsynlyv)** | Multi-tenant QR menu & real-time ordering backend for restaurants | Java 21 · Spring Boot · PostgreSQL · Redis · Docker |
-| **[Excermol](https://github.com/nicathsynlyv)** | Spring Boot backend core system with tests and an admin dashboard | Spring Boot · Spring Security · JUnit 5 |
-| **[Add your next project](https://github.com/nicathsynlyv)** | One-line description of what it does and why it matters | Tech · Tech · Tech |
-
----
-
-## 📊 GitHub stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=nicathsynlyv&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nicathsynlyv&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=nicathsynlyv&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-</p>
-
----
-
-## 🤝 Let's connect
-
-I'm open to **backend / Java developer roles** and interesting collaborations. If you have an idea, a team or a problem worth solving, reach out at **huseynaliyevnijat@gmail.com** or via [LinkedIn](https://www.linkedin.com/in/nijathuseynaliyev).
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,50:0EA5E9,100:0F172A&height=100&section=footer" alt="Footer" />
-</p>
+**Open to Java / backend roles and interesting collaborations.** The fastest way to reach me is [email](mailto:huseynaliyevnijat@gmail.com).
