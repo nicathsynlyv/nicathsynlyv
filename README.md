@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./snow.svg" alt="Winter snow" width="100%" />
+  <img src="./snow1.svg" alt="" width="100%" />
 </p>
 
 <p align="center">
@@ -12,7 +12,9 @@
   <a href="mailto:huseynaliyevnijat@gmail.com"><img src="https://img.shields.io/badge/Gmail-huseynaliyevnijat@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
 </p>
 
----
+<p align="center">
+  <img src="./snow2.svg" alt="" width="100%" />
+</p>
 
 ### 👨‍💻 About Me
 - 🎓 **IT Graduate (2026)** specializing in **Java Backend Engineering**
@@ -21,7 +23,9 @@
 - 💬 Ask me about **Java 21, Spring Boot, Spring Security (JWT/OAuth2), PostgreSQL, Redis, and Docker**
 - 🌐 Explore my work and portfolio at **[nicathsynlyv.com](https://nicathsynlyv.com)**
 
----
+<p align="center">
+  <img src="./snow3.svg" alt="" width="100%" />
+</p>
 
 ### 🧠 What I Build & Engineering Focus
 - **Backend & SaaS Systems:** Multi-tenant architectures, real-time order workflows, and CRM/automation APIs built with **Java 21 & Spring Boot**
@@ -30,7 +34,9 @@
 - **Testing & Quality:** Automated integration and unit testing with **Testcontainers**, **MockMvc**, and **JUnit 5**
 - **Deployment & DevOps:** Containerized multi-service applications with **Docker**, **Docker Compose**, **Docker Hub**, and **GitHub Actions CI/CD**
 
----
+<p align="center">
+  <img src="./snow1.svg" alt="" width="100%" />
+</p>
 
 ### 🛠️ Tech Stack & Tools
 
@@ -66,10 +72,16 @@
   <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" />
 </p>
 
----
+<p align="center">
+  <img src="./snow2.svg" alt="" width="100%" />
+</p>
 
 ### 📊 GitHub Activity
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=nicathsynlyv&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img src="./snow3.svg" alt="" width="100%" />
 </p>
