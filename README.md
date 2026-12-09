@@ -74,7 +74,3 @@
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=nicathsynlyv&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=nicathsynlyv&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Graph" />
-</p>
