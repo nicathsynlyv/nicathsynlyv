@@ -1,107 +1,71 @@
-<div align="center">
-  <img src="./hero.svg" alt="Nicat Hüseynəliyev — Java Backend Developer" width="100%" />
-</div>
-
-<br/>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=760&lines=Hi+%F0%9F%91%8B%2C+I'm+Nicat+H%C3%BCseyn%C9%99liyev;Java+Backend+Developer;Building+Scalable+%26+Secure+Spring+Boot+APIs" alt="Typing SVG" />
+</p>
 
 <p align="center">
-  <a href="https://nicathsynlyv.com" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-nicathsynlyv.com-161B22?style=for-the-badge&logo=google-chrome&logoColor=58A6FF" alt="Portfolio"/>
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/nijathuseynaliyev" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-161B22?style=for-the-badge&logo=linkedin&logoColor=58A6FF" alt="LinkedIn"/>
-  </a>
-  &nbsp;&nbsp;
-  <a href="mailto:huseynaliyevnijat@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-huseynaliyevnijat@gmail.com-161B22?style=for-the-badge&logo=gmail&logoColor=58A6FF" alt="Gmail"/>
-  </a>
+  <a href="https://nicathsynlyv.com" target="_blank"><img src="https://img.shields.io/badge/Portfolio-nicathsynlyv.com-0A66C2?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio"/></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/nijathuseynaliyev" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>&nbsp;&nbsp;&nbsp;
+  <a href="mailto:huseynaliyevnijat@gmail.com"><img src="https://img.shields.io/badge/Gmail-huseynaliyevnijat@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
 </p>
 
 ---
 
-### About Me
-
-- **IT Graduate (2026)** specializing in **Java Backend Engineering**
-- Focused on building **scalable REST APIs, multi-tenant SaaS platforms, and real-time backend systems**
-- Deepening expertise in **Microservices Architecture, System Design & High-Concurrency Java**
-- Ask me about **Java 21, Spring Boot, Spring Security (JWT/OAuth2), PostgreSQL, Redis, and Docker**
-- Explore my work and portfolio at **[nicathsynlyv.com](https://nicathsynlyv.com)**
-
----
-
-### Engineering Focus
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <b>Backend & SaaS Systems</b><br/>
-      Multi-tenant architectures, real-time order workflows, and CRM/automation APIs built with <b>Java 21 & Spring Boot</b>.
-    </td>
-    <td width="50%" valign="top">
-      <b>Clean Architecture</b><br/>
-      Layered design (<code>Controller → Service → Repository → Entity</code>) with strict DTO mapping and constructor injection.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <b>Security & Auth</b><br/>
-      Stateless JWT authentication, HTTP-only refresh cookie rotation, OAuth2 social login, and IP-based rate limiting.
-    </td>
-    <td width="50%" valign="top">
-      <b>Testing & DevOps</b><br/>
-      Automated integration and unit testing with <b>Testcontainers, MockMvc, JUnit 5</b>, containerized via <b>Docker, Docker Hub & GitHub Actions</b>.
-    </td>
-  </tr>
-</table>
+### 👨‍💻 About Me
+- 🎓 **IT Graduate (2026)** specializing in **Java Backend Engineering**
+- 🔭 Focused on building **scalable REST APIs, multi-tenant SaaS platforms, and real-time backend systems**
+- 🌱 Deepening my expertise in **Microservices Architecture, System Design & High-Concurrency Java**
+- 💬 Ask me about **Java 21, Spring Boot, Spring Security (JWT/OAuth2), PostgreSQL, Redis, and Docker**
+- 🌐 Explore my work and portfolio at **[nicathsynlyv.com](https://nicathsynlyv.com)**
 
 ---
 
-### Tech Stack
-
-<table>
-  <tr>
-    <td width="28%"><b>Backend & Core</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Java_21-161B22?style=flat-square&logo=openjdk&logoColor=ED8B00" />
-      <img src="https://img.shields.io/badge/Spring_Boot-161B22?style=flat-square&logo=spring-boot&logoColor=6DB33F" />
-      <img src="https://img.shields.io/badge/Spring_Security-161B22?style=flat-square&logo=springsecurity&logoColor=6DB33F" />
-      <img src="https://img.shields.io/badge/REST_API-161B22?style=flat-square&logo=fastapi&logoColor=58A6FF" />
-      <img src="https://img.shields.io/badge/Swagger-161B22?style=flat-square&logo=swagger&logoColor=85EA2D" />
-    </td>
-  </tr>
-  <tr>
-    <td><b>Databases & Caching</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/PostgreSQL-161B22?style=flat-square&logo=postgresql&logoColor=316192" />
-      <img src="https://img.shields.io/badge/Redis-161B22?style=flat-square&logo=redis&logoColor=DC382D" />
-    </td>
-  </tr>
-  <tr>
-    <td><b>DevOps & Testing</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Docker-161B22?style=flat-square&logo=docker&logoColor=2CA5E0" />
-      <img src="https://img.shields.io/badge/Docker_Hub-161B22?style=flat-square&logo=docker&logoColor=2496ED" />
-      <img src="https://img.shields.io/badge/GitHub_Actions-161B22?style=flat-square&logo=github-actions&logoColor=2088FF" />
-      <img src="https://img.shields.io/badge/Git-161B22?style=flat-square&logo=git&logoColor=F05032" />
-      <img src="https://img.shields.io/badge/DBeaver-161B22?style=flat-square&logo=dbeaver&logoColor=8B949E" />
-      <img src="https://img.shields.io/badge/Postman-161B22?style=flat-square&logo=postman&logoColor=FF6C37" />
-      <img src="https://img.shields.io/badge/JUnit_5-161B22?style=flat-square&logo=junit5&logoColor=25A162" />
-    </td>
-  </tr>
-  <tr>
-    <td><b>Frontend (Familiarity)</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/React-161B22?style=flat-square&logo=react&logoColor=61DAFB" />
-      <img src="https://img.shields.io/badge/TypeScript-161B22?style=flat-square&logo=typescript&logoColor=3178C6" />
-    </td>
-  </tr>
-</table>
+### 🧠 What I Build & Engineering Focus
+- **Backend & SaaS Systems:** Multi-tenant architectures, real-time order workflows, and CRM/automation APIs built with **Java 21 & Spring Boot**
+- **Clean Architecture:** Layered design (`Controller → Service → Repository → Entity`) with strict DTO mapping and constructor injection
+- **Security & Auth:** Stateless JWT authentication, HTTP-only refresh cookie rotation, OAuth2 social login, and IP-based rate limiting
+- **Testing & Quality:** Automated integration and unit testing with **Testcontainers**, **MockMvc**, and **JUnit 5**
+- **Deployment & DevOps:** Containerized multi-service applications with **Docker**, **Docker Compose**, **Docker Hub**, and **GitHub Actions CI/CD**
 
 ---
 
-### GitHub Activity
+### 🛠️ Tech Stack & Tools
+
+**Backend & Core**
+<p>
+  <img src="https://img.shields.io/badge/Java_21-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white" />
+  <img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white" />
+  <img src="https://img.shields.io/badge/REST_API-02569B?style=for-the-badge&logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black" />
+</p>
+
+**Databases & Caching**
+<p>
+  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
+</p>
+
+**DevOps, Testing & Tools**
+<p>
+  <img src="https://img.shields.io/badge/Docker-2CA5E0?style=for-the-badge&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker_Hub-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/DBeaver-382923?style=for-the-badge&logo=dbeaver&logoColor=white" />
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
+  <img src="https://img.shields.io/badge/JUnit5-25A162?style=for-the-badge&logo=junit5&logoColor=white" />
+</p>
+
+**Frontend (Familiarity)**
+<p>
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" />
+</p>
+
+---
+
+### 📊 GitHub Activity
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=nicathsynlyv&theme=github-dark-blue&hide_border=true&background=0D1117" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=nicathsynlyv&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
