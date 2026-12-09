@@ -18,28 +18,19 @@
 
 ### 👨‍💻 About Me
 - 🎓 **IT Graduate (2026)** & **Peerstack Academy** student specializing in **Java Backend Engineering**
-- 🔭 Currently building **[qrmenu](https://github.com/nicathsynlyv/qrmenu)** — a multi-tenant restaurant QR-menu & real-time ordering system
+- 🔭 Focused on building **scalable REST APIs, multi-tenant SaaS platforms, and real-time backend systems**
 - 🌱 Deepening my expertise in **Microservices Architecture, System Design & High-Concurrency Java**
 - 💬 Ask me about **Java 21, Spring Boot, Spring Security (JWT/OAuth2), PostgreSQL, Redis, and Docker**
-- 🌐 Personal Website: **[nicathsynlyv.com](https://nicathsynlyv.com)**
+- 🌐 Explore my work and portfolio at **[nicathsynlyv.com](https://nicathsynlyv.com)**
 
 ---
 
-### 🧠 Engineering Focus & Architecture
+### 🧠 What I Build & Engineering Focus
+- **Backend & SaaS Systems:** Multi-tenant architectures, real-time order & tracking workflows, and CRM/automation APIs built with **Java 21 & Spring Boot**
 - **Clean Architecture:** Layered design (`Controller → Service → Repository → Entity`) with strict DTO mapping and constructor injection
 - **Security & Auth:** Stateless JWT authentication, HTTP-only refresh cookie rotation, OAuth2 social login, and IP-based rate limiting
 - **Testing & Quality:** Automated integration testing with **Testcontainers**, **MockMvc**, **JUnit 5**, and **AssertJ**
-- **Deployment & DevOps:** Containerized multi-service apps with **Docker Compose**, **GitHub Actions CI/CD**, and **Linux VPS** administration via SSH
-
----
-
-### 🚀 Featured Projects
-
-| Project | Description | Tech Stack |
-| :--- | :--- | :--- |
-| **[QRMenu](https://github.com/nicathsynlyv/qrmenu)** | Multi-tenant restaurant ordering platform with table session management, kitchen order display, IP rate-limiting, and JWT refresh-cookie auth. | `Java` `Spring Boot` `PostgreSQL` `React` `TypeScript` `Testcontainers` |
-| **[Excermol](https://github.com/nicathsynlyv)** | Enterprise CRM & marketing automation backend with OAuth2 login, Redis caching, Swagger/OpenAPI docs, and CI/CD Docker Hub deployment. | `Java 21` `Spring Boot 3` `PostgreSQL` `Redis` `Docker` `GitHub Actions` |
-| **[GPS Tracker](https://github.com/nicathsynlyv)** | Real-time vehicle tracking backend prototype supporting live coordinate streaming and location history queries. | `Java` `Spring Boot` `WebSocket/STOMP` `PostgreSQL` |
+- **Deployment & DevOps:** Containerized multi-service applications with **Docker Compose**, **GitHub Actions CI/CD**, and **Linux VPS** administration
 
 ---
 
