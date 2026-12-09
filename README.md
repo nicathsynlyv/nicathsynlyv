@@ -17,7 +17,7 @@
 ---
 
 ### 👨‍💻 About Me
-- 🎓 **IT Graduate (2026)** & **Peerstack Academy** student specializing in **Java Backend Engineering**
+- 🎓 **IT Graduate (2026)** specializing in **Java Backend Engineering**
 - 🔭 Focused on building **scalable REST APIs, multi-tenant SaaS platforms, and real-time backend systems**
 - 🌱 Deepening my expertise in **Microservices Architecture, System Design & High-Concurrency Java**
 - 💬 Ask me about **Java 21, Spring Boot, Spring Security (JWT/OAuth2), PostgreSQL, Redis, and Docker**
@@ -29,8 +29,8 @@
 - **Backend & SaaS Systems:** Multi-tenant architectures, real-time order workflows, and CRM/automation APIs built with **Java 21 & Spring Boot**
 - **Clean Architecture:** Layered design (`Controller → Service → Repository → Entity`) with strict DTO mapping and constructor injection
 - **Security & Auth:** Stateless JWT authentication, HTTP-only refresh cookie rotation, OAuth2 social login, and IP-based rate limiting
-- **Testing & Quality:** Automated integration testing with **Testcontainers**, **MockMvc**, **JUnit 5**, and **AssertJ**
-- **Deployment & DevOps:** Containerized multi-service applications with **Docker Compose** and **GitHub Actions CI/CD**
+- **Testing & Quality:** Automated integration and unit testing with **Testcontainers**, **MockMvc**, and **JUnit 5**
+- **Deployment & DevOps:** Containerized multi-service applications with **Docker**, **Docker Compose**, **Docker Hub**, and **GitHub Actions CI/CD**
 
 ---
 
@@ -54,6 +54,7 @@
 **DevOps, Testing & Tools**
 <p>
   <img src="https://img.shields.io/badge/Docker-2CA5E0?style=for-the-badge&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker_Hub-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/DBeaver-382923?style=for-the-badge&logo=dbeaver&logoColor=white" />
