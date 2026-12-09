@@ -3,15 +3,9 @@
 </p>
 
 <p align="center">
-  <a href="https://nicathsynlyv.com" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-nicathsynlyv.com-0A66C2?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio"/>
-    
-<a href="https://www.linkedin.com/in/nijathuseynaliyev" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:huseynaliyevnijat@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-huseynaliyevnijat@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
-  </a>
+  <a href="https://nicathsynlyv.com" target="_blank"><img src="https://img.shields.io/badge/Portfolio-nicathsynlyv.com-0A66C2?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio"/></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/nijathuseynaliyev" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>&nbsp;&nbsp;&nbsp;
+  <a href="mailto:huseynaliyevnijat@gmail.com"><img src="https://img.shields.io/badge/Gmail-huseynaliyevnijat@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
 </p>
 
 ---
