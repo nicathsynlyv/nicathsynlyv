@@ -22,10 +22,12 @@ jobs:
             dist/github-contribution-grid-snake.svg?color_snake=B91C1C
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=B91C1C
 
-      - name: Hide snake progress bar
+      - name: Hide snake progress bar and color snake dark red
         run: |
           sed -i 's/viewBox="-16 -32 880 192"/viewBox="-16 -32 880 155"/g' dist/github-contribution-grid-snake.svg
           sed -i 's/viewBox="-16 -32 880 192"/viewBox="-16 -32 880 155"/g' dist/github-contribution-grid-snake-dark.svg
+          sed -i 's/--cs:[^;]*/--cs:#8B0000/g' dist/github-contribution-grid-snake.svg
+          sed -i 's/--cs:[^;]*/--cs:#8B0000/g' dist/github-contribution-grid-snake-dark.svg
 
       - name: Push github-contribution-grid-snake.svg to the output branch
         uses: crazy-max/ghaction-github-pages@v4
