@@ -54,22 +54,22 @@
   </style>
 
   
-  <path class="bolt b1" d="M68 42 L92 58 L80 68 L104 76" />
-  <path class="bolt b2" d="M192 36 L168 54 L182 64 L156 78" />
-  <path class="bolt b3" d="M130 12 L120 32 L134 36 L124 52" />
+  <path class="bolt b1" d="M74 44 L96 58 L84 68 L104 75" />
+  <path class="bolt b2" d="M186 38 L164 54 L176 64 L156 76" />
+  <path class="bolt b3" d="M130 12 L120 30 L134 35 L125 48" />
 
   
   <g class="hammer">
     
-    <rect x="123" y="82" width="14" height="58" rx="4" fill="url(#handle)" stroke="#1F2937" stroke-width="1.5" />
-    <line x1="123" y1="95" x2="137" y2="95" stroke="#111827" stroke-width="2" />
-    <line x1="123" y1="108" x2="137" y2="108" stroke="#111827" stroke-width="2" />
-    <line x1="123" y1="121" x2="137" y2="121" stroke="#111827" stroke-width="2" />
+    <rect x="123" y="84" width="14" height="56" rx="4" fill="url(#handle)" stroke="#1F2937" stroke-width="1.5" />
+    <line x1="123" y1="96" x2="137" y2="96" stroke="#111827" stroke-width="2" />
+    <line x1="123" y1="109" x2="137" y2="109" stroke="#111827" stroke-width="2" />
+    <line x1="123" y1="122" x2="137" y2="122" stroke="#111827" stroke-width="2" />
     <rect x="121" y="138" width="18" height="6" rx="2" fill="#9CA3AF" />
 
     
-    <polygon points="88,46 172,46 180,54 180,76 172,84 88,84 80,76 80,54" fill="url(#metal)" stroke="#E5E7EB" stroke-width="1.5" />
-    <line x1="90" y1="54" x2="170" y2="54" stroke="#F3F4F6" stroke-width="1" opacity="0.6" />
+    <rect x="95" y="45" width="70" height="40" rx="11" fill="url(#metal)" stroke="#E5E7EB" stroke-width="1.5" />
+    <line x1="107" y1="53" x2="153" y2="53" stroke="#F3F4F6" stroke-width="1" opacity="0.6" />
     
     <circle cx="130" cy="65" r="7" fill="none" stroke="#38BDF8" stroke-width="2" filter="url(#glow-blue)" />
   </g>
