@@ -82,3 +82,25 @@
     <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/nicathsynlyv/nicathsynlyv/output/github-contribution-grid-snake.svg" />
   </picture>
 </p>
+### 📊 GitHub Activity
+
+<br>
+
+<table border="0" width="100%">
+  <tr>
+    <td align="left" width="60%">
+      <img src="https://streak-stats.demolab.com?user=nicathsynlyv&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+    </td>
+    <td align="center" width="40%">
+      <img src="./iron-man.svg" width="215" alt="Iron Man" />
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nicathsynlyv/nicathsynlyv/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/nicathsynlyv/nicathsynlyv/output/github-contribution-grid-snake.svg" />
+    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/nicathsynlyv/nicathsynlyv/output/github-contribution-grid-snake.svg" />
+  </picture>
+</p>
