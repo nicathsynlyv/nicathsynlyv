@@ -31,6 +31,7 @@
 ---
 
 ### 🛠️ Tech Stack & Tools
+<img align="right" src="./doom-chibi.svg" width="210" alt="Doctor Doom" />
 
 **Backend & Core**
 <p>
