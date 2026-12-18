@@ -71,7 +71,7 @@
 <br>
 
 <p align="left">
-  <img align="right" src="./iron-man.svg" width="180" alt="Iron Man" />
+  <img align="right" src="./ironman.svg" width="180" alt="Iron Man" />
   <img src="https://streak-stats.demolab.com?user=nicathsynlyv&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
