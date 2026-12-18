@@ -66,10 +66,9 @@
 </p>
 
 ---
-
 ### 📊 GitHub Activity
 
-<p align="center">
+<p align="left">
   <img src="https://streak-stats.demolab.com?user=nicathsynlyv&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
