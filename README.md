@@ -11,6 +11,8 @@
 ---
 
 ### 👨‍💻 About Me
+<img align="right" src="./mjolnir.svg" width="190" alt="Mjolnir" />
+
 - 🎓 **IT Graduate (2026)** specializing in **Java Backend Engineering**
 - 🔭 Focused on building **scalable REST APIs, multi-tenant SaaS platforms, and real-time backend systems**
 - 🌱 Deepening my expertise in **Microservices Architecture, System Design & High-Concurrency Java**
