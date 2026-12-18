@@ -1,0 +1,160 @@
+<svg width="240" height="240" viewBox="0 0 240 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <filter id="im-glow-blue" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="5" result="blur1" />
+      <feGaussianBlur stdDeviation="2" result="blur2" />
+      <feMerge>
+        <feMergeNode in="blur1" />
+        <feMergeNode in="blur2" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <linearGradient id="im-chibi-red" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EF4444" />
+      <stop offset="55%" stop-color="#DC2626" />
+      <stop offset="100%" stop-color="#991B1B" />
+    </linearGradient>
+
+    <linearGradient id="im-chibi-gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FEF08A" />
+      <stop offset="50%" stop-color="#FACC15" />
+      <stop offset="100%" stop-color="#CA8A04" />
+    </linearGradient>
+
+    <radialGradient id="repulsor-magic" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="40%" stop-color="#7DD3FC" />
+      <stop offset="80%" stop-color="#0284C7" />
+      <stop offset="100%" stop-color="#0369A1" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <style>
+    .im-float {
+      transform-origin: 120px 120px;
+      animation: float-im 3.2s ease-in-out infinite;
+    }
+    .arc-static {
+      filter: url(#im-glow-blue);
+      opacity: 1;
+    }
+    .energy-orb {
+      filter: url(#im-glow-blue);
+      animation: orb-pulse 2s ease-in-out infinite alternate;
+    }
+    .energy-sparkle {
+      fill: #BAE6FD;
+      filter: url(#im-glow-blue);
+      animation: sparkle-burst 1.6s ease-in-out infinite alternate;
+    }
+    .energy-stream {
+      stroke: #38BDF8;
+      stroke-width: 2;
+      stroke-linecap: round;
+      fill: none;
+      filter: url(#im-glow-blue);
+      stroke-dasharray: 8 12;
+      animation: stream-dash 2s linear infinite;
+    }
+    .jet-flame {
+      filter: url(#im-glow-blue);
+      opacity: 1;
+    }
+
+    .s1 { animation-delay: 0s; }
+    .s2 { animation-delay: 0.4s; }
+    .s3 { animation-delay: 0.8s; }
+    .s4 { animation-delay: 1.2s; }
+
+    @keyframes float-im {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-7px); }
+    }
+    @keyframes orb-pulse {
+      0% { transform: scale(0.92); opacity: 0.75; }
+      100% { transform: scale(1.1); opacity: 1; }
+    }
+    @keyframes sparkle-burst {
+      0% { transform: scale(0.6) rotate(0deg); opacity: 0.4; }
+      100% { transform: scale(1.15) rotate(45deg); opacity: 1; }
+    }
+    @keyframes stream-dash {
+      to { stroke-dashoffset: -20; }
+    }
+  </style>
+
+  <g class="im-float">
+    <polygon class="jet-flame" points="95,198 111,198 103,222" fill="#38BDF8" />
+    <polygon class="jet-flame" points="98,198 108,198 103,213" fill="#E0F2FE" />
+    <polygon class="jet-flame" points="129,198 145,198 137,222" fill="#38BDF8" />
+    <polygon class="jet-flame" points="132,198 142,198 137,213" fill="#E0F2FE" />
+
+    <g stroke="#0A0A0A" stroke-width="3.5" stroke-linejoin="round">
+      <rect x="92" y="168" width="22" height="32" rx="10" fill="url(#im-chibi-gold)" />
+      <path d="M90 190 Q103 184 116 190 L114 202 Q103 206 92 202 Z" fill="url(#im-chibi-red)" />
+      <rect x="126" y="168" width="22" height="32" rx="10" fill="url(#im-chibi-gold)" />
+      <path d="M124 190 Q137 184 150 190 L148 202 Q137 206 126 202 Z" fill="url(#im-chibi-red)" />
+    </g>
+
+    <path d="M90 124 L150 124 L154 172 Q120 178 86 172 Z" fill="url(#im-chibi-red)" stroke="#0A0A0A" stroke-width="3.5" stroke-linejoin="round" />
+    <path d="M98 150 L142 150 L140 168 L100 168 Z" fill="url(#im-chibi-gold)" stroke="#0A0A0A" stroke-width="2.5" stroke-linejoin="round" />
+    <line x1="100" y1="159" x2="140" y2="159" stroke="#0A0A0A" stroke-width="2" />
+
+    
+    <polygon points="120,148 109,130 131,130" fill="#0F172A" stroke="#0A0A0A" stroke-width="2.5" stroke-linejoin="round" />
+    <polygon class="arc-static" points="120,144 113,132 127,132" fill="#7DD3FC" />
+    <polygon class="arc-static" points="120,140 116,134 124,134" fill="#FFFFFF" />
+
+    <g stroke="#0A0A0A" stroke-width="3" stroke-linejoin="round">
+      <path d="M88 128 L66 138 L62 152 L84 148 Z" fill="url(#im-chibi-red)" />
+      <circle cx="56" cy="136" r="14" fill="url(#im-chibi-gold)" />
+      <rect x="34" y="122" width="16" height="9" rx="4" transform="rotate(-20 34 122)" fill="url(#im-chibi-red)" />
+      <rect x="32" y="135" width="16" height="9" rx="4" fill="url(#im-chibi-red)" />
+      <rect x="38" y="147" width="15" height="9" rx="4" transform="rotate(20 38 147)" fill="url(#im-chibi-red)" />
+    </g>
+
+    <g stroke="#0A0A0A" stroke-width="3" stroke-linejoin="round">
+      <path d="M152 128 L174 138 L178 152 L156 148 Z" fill="url(#im-chibi-red)" />
+      <circle cx="184" cy="136" r="14" fill="url(#im-chibi-gold)" />
+      <rect x="190" y="117" width="16" height="9" rx="4" transform="rotate(20 190 117)" fill="url(#im-chibi-red)" />
+      <rect x="192" y="135" width="16" height="9" rx="4" fill="url(#im-chibi-red)" />
+      <rect x="187" y="152" width="15" height="9" rx="4" transform="rotate(-20 187 152)" fill="url(#im-chibi-red)" />
+    </g>
+
+    <rect x="64" y="64" width="14" height="32" rx="5" fill="url(#im-chibi-red)" stroke="#0A0A0A" stroke-width="3.5" />
+    <rect x="162" y="64" width="14" height="32" rx="5" fill="url(#im-chibi-red)" stroke="#0A0A0A" stroke-width="3.5" />
+
+    <path d="M120 22 C152 22, 168 42, 168 78 C168 106, 156 122, 120 124 C84 122, 72 106, 72 78 C72 42, 88 22, 120 22 Z" fill="url(#im-chibi-red)" stroke="#0A0A0A" stroke-width="4" stroke-linejoin="round" />
+    <path d="M90 36 Q120 26 150 36" stroke="#FCA5A5" stroke-width="3.5" stroke-linecap="round" opacity="0.7" fill="none" />
+
+    <path d="M120 40 L102 40 L98 56 L86 50 L80 76 L86 105 L100 117 L120 119 L140 117 L154 105 L160 76 L154 50 L142 56 L138 40 Z" fill="url(#im-chibi-gold)" stroke="#0A0A0A" stroke-width="3.5" stroke-linejoin="round" />
+
+    <rect x="108" y="34" width="24" height="12" rx="3" fill="url(#im-chibi-red)" stroke="#0A0A0A" stroke-width="2.5" />
+
+    <path d="M94 106 L146 106 L140 120 L120 124 L100 120 Z" fill="url(#im-chibi-red)" stroke="#0A0A0A" stroke-width="3.2" stroke-linejoin="round" />
+    <path d="M102 109 L138 109 L134 115 L106 115 Z" fill="url(#im-chibi-gold)" stroke="#0A0A0A" stroke-width="2" stroke-linejoin="round" />
+    <line x1="106" y1="101" x2="134" y2="101" stroke="#0A0A0A" stroke-width="3" stroke-linecap="round" />
+
+    <polygon points="88,76 112,84 109,91 90,86" fill="#0F172A" stroke="#0A0A0A" stroke-width="2" />
+    <polygon points="152,76 128,84 131,91 150,86" fill="#0F172A" stroke="#0A0A0A" stroke-width="2" />
+    <polygon points="90.5,78.5 110,84.8 108,89 92,85" fill="#E0F2FE" />
+    <polygon points="149.5,78.5 130,84.8 132,89 148,85" fill="#E0F2FE" />
+
+    <g transform="translate(56, 136)">
+      <circle class="energy-orb" cx="0" cy="0" r="15" fill="url(#repulsor-magic)" />
+      <path class="energy-stream" d="M-10 -10 C-25 -25, -15 -45, -5 -35 C5 -25, -10 -5, -20 -15" />
+      <polygon class="energy-sparkle s1" points="0,-12 3,-3 12,0 3,3 0,12 -3,3 -12,0 -3,-3" transform="translate(-18, -22) scale(0.55)" />
+      <polygon class="energy-sparkle s2" points="0,-12 3,-3 12,0 3,3 0,12 -3,3 -12,0 -3,-3" transform="translate(14, -18) scale(0.45)" />
+      <circle class="energy-sparkle s3" cx="-12" cy="18" r="3" fill="#7DD3FC" />
+    </g>
+
+    <g transform="translate(184, 136)">
+      <circle class="energy-orb" cx="0" cy="0" r="15" fill="url(#repulsor-magic)" />
+      <path class="energy-stream" d="M10 -10 C25 -25, 15 -45, 5 -35 C-5 -25, 10 -5, 20 -15" />
+      <polygon class="energy-sparkle s1" points="0,-12 3,-3 12,0 3,3 0,12 -3,3 -12,0 -3,-3" transform="translate(18, -22) scale(0.55)" />
+      <polygon class="energy-sparkle s2" points="0,-12 3,-3 12,0 3,3 0,12 -3,3 -12,0 -3,-3" transform="translate(-14, -18) scale(0.45)" />
+      <circle class="energy-sparkle s4" cx="12" cy="18" r="3" fill="#7DD3FC" />
+    </g>
+  </g>
+</svg>
