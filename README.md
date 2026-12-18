@@ -11,7 +11,7 @@
 ---
 
 ### 👨‍💻 About Me
-<img align="right" src="./mjolnir-v2.svg" width="190" alt="Mjolnir" />
+<img src="./black-hole.svg" width="520" alt="Black Hole Animation" />
 
 - 🎓 **IT Graduate (2026)** specializing in **Java Backend Engineering**
 - 🔭 Focused on building **scalable REST APIs, multi-tenant SaaS platforms, and real-time backend systems**
