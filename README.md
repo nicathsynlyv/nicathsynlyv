@@ -86,16 +86,10 @@
 
 <br>
 
-<table border="0" width="100%">
-  <tr>
-    <td align="left" width="60%">
-      <img src="https://streak-stats.demolab.com?user=nicathsynlyv&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-    </td>
-    <td align="center" width="40%">
-      <img src="./iron-man.svg" width="215" alt="Iron Man" />
-    </td>
-  </tr>
-</table>
+<p align="left">
+  <img align="right" src="./iron-man.svg" width="180" alt="Iron Man" />
+  <img src="https://streak-stats.demolab.com?user=nicathsynlyv&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
 
 <p align="center">
   <picture>
