@@ -10,7 +10,7 @@
 
 ---
 
-### 🧑‍💻 About Me
+### 🧑‍💻 About Me.
 
 - 🎓 **IT Graduate (2026)** specializing in **Java Backend Engineering**
 - 🔭 Focused on building **scalable REST APIs, multi-tenant SaaS platforms, and real-time backend systems**
@@ -20,7 +20,7 @@
 
 ---
 
-### 🧠 What I Build & Engineering Focus
+### 🧠 What I Build & Engineering Focus.
 - **Backend & SaaS Systems:** Multi-tenant architectures, real-time order workflows, and CRM/automation APIs built with **Java 21 & Spring Boot**
 - **Clean Architecture:** Layered design (`Controller → Service → Repository → Entity`) with strict DTO mapping and constructor injection
 - **Security & Auth:** Stateless JWT authentication, HTTP-only refresh cookie rotation, OAuth2 social login, and IP-based rate limiting
